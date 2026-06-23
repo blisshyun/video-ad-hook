@@ -1,0 +1,25 @@
+# 분석 산출물 (작업 폴더)
+video-ad-hook-*/
+video-test-*/
+frames/
+stt/
+analysis/
+
+# 미디어/모델 캐시
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+*.png
+*.jpg
+
+# 파이썬
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
